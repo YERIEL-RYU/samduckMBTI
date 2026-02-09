@@ -1,0 +1,158 @@
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px 0;
+}
+
+.resultCard {
+  background: rgba(99, 110, 114, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 40px 32px;
+  text-align: center;
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.confetti {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  animation: pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  70% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.resultTitle {
+  color: #b2bec3;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mbtiType {
+  display: inline-block;
+  padding: 16px 40px;
+  background: #b2bec3;
+  color: #2d3436;
+  font-size: 2.2rem;
+  font-weight: 800;
+  border-radius: 16px;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+  animation: pop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s both;
+}
+
+.resultSub {
+  color: #b2bec3;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.character {
+  color: #74b9ff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.title {
+  color: #b2bec3;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.imageWrap {
+  margin-bottom: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(99, 110, 114, 0.2);
+}
+
+.resultImage {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  vertical-align: top;
+}
+
+.detailCard {
+  background: rgba(99, 110, 114, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 28px 24px;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #dfe6e9;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section:last-of-type {
+  margin-bottom: 0;
+}
+
+.sectionLabel {
+  display: inline-block;
+  color: #b2bec3;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  padding: 4px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 100px;
+}
+
+.sectionContent {
+  color: #dfe6e9;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.bibleVerse {
+  color: #74b9ff;
+  font-size: 1rem;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.source {
+  color: rgba(178, 190, 195, 0.7);
+  font-size: 0.8rem;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.restartBtn {
+  width: 100%;
+  padding: 22px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2d3436;
+  background: #b2bec3;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.restartBtn:hover {
+  background: #dfe6e9;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.restartBtn:active {
+  transform: translateY(0);
+}
